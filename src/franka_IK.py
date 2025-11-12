@@ -115,8 +115,8 @@ def plan_pick_and_place_trajectory(model, data, ik_solver_args):
 # ======================================================================================
 
 # --- Setup ---
-MENAGERIE_PATH = r"C:/Users/Vivek Sai/Downloads/Mujoco/mujoco_menagerie"
-FRANKA_SCENE_XML = f"{MENAGERIE_PATH}/franka_emika_panda/scene.xml"
+ASSET_PATH = r"C:/Users/Vivek Sai/Downloads/Mujoco/Vision-Language-Control Robot in Simulation/franka_emika_panda"
+FRANKA_SCENE_XML = f"{ASSET_PATH}/scene.xml"
 model = mujoco.MjModel.from_xml_path(FRANKA_SCENE_XML)
 data = mujoco.MjData(model)
 
