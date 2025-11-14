@@ -36,13 +36,17 @@
     <!-- table top z = 0.25 + 0.015 = 0.265 -->
     <!-- red cube half-height = 0.02 -> center z = 0.265 + 0.02 + small_eps -->
     <body name="red_cube" pos="0.3 -0.2 0.285">
-      <geom type="box" size="0.02 0.02 0.02" pos="0 0 0" rgba="1 0 0 1"/>
+      <!-- A 'free' joint gives it 6 degrees of freedom (3 translation, 3 rotation) -->
+      <joint type="free"/>
+      <!-- We add a mass property to the geom so it has inertia and can be picked up -->
+      <geom type="box" size="0.02 0.02 0.02" pos="0 0 0" rgba="1 0 0 1" mass="0.1"/>
     </body>
 
     <!-- BLUE BLOCK on TABLE 2 -->
     <!-- blue block half-height = 0.03 -> center z = 0.265 + 0.03 + small_eps -->
     <body name="blue_block" pos="0.3 0.2 0.295">
-      <geom type="box" size="0.03 0.03 0.03" pos="0 0 0" rgba="0 0 1 1"/>
+      <joint type="free"/>
+      <geom type="box" size="0.03 0.03 0.03" pos="0 0 0" rgba="0 0 1 1" mass="0.15"/>
     </body>
 
   </worldbody>
