@@ -4,7 +4,7 @@ import mujoco.viewer
 import time
 from scipy.spatial.transform import Rotation as R # Dependency for target generation
 from ik.franka_ik_api import solve_IK_for_pose
-from control.franka_pid_api import FrankaJointPID
+from franka_pid_api import FrankaJointPID
 
 # ======================================================================================
 #  2. TRAJECTORY PLANNER (Logic adapted from get_grasp_pose_using_ik.py)
